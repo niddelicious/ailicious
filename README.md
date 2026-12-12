@@ -118,3 +118,9 @@ Using "!so <username>" will trigger a shoutout to the specified user. The bot wi
 - connect all: Joins all channels configured in config.ini and have been loaded
 - configured: Lists all configured sections, aka channels (including twitch chat)
 - exit: Stops all modules and exits the program
+
+## License
+
+Copyright (C) 2023–2026 Nidde Nedelius
+
+Licensed under the [GNU Affero General Public License v3.0 or later](LICENSE) (`AGPL-3.0-or-later`). You may use, study, change and share it, as long as anything you distribute or run as a network service based on it is shared under the same license, with its source.
